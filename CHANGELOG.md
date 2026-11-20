@@ -2,6 +2,12 @@
 
 Every release of NX9, newest first.  Download any of them from the [releases page](https://github.com/functional-dev/nx9-releases/releases).
 
+## 1.3.6
+
+- **Rearrange the grid by dragging:**  on a Mac, press a window's box and drag it.  On a phone, hold the box for a moment, then drag.  The other boxes slide out of the way as it passes, and a box dropped on an empty space takes that space.  When you let go, each window takes the number of its new place:  its ⌥ shortcut in the dashboard, and the workspace its window sits on.  Tap Done, press Escape or tap outside the boxes to finish.
+- **Next on multi-part questions:**  when one part of a question lets you tick several answers and more parts follow, Claude Code shows Next instead of Submit.  NX9 now shows it as a filled Next button, so you can move on from the dashboard.  Before, there were ticks and no way forward.
+- **One window per session:**  NX9's launcher checks whether a session already has a window before opening one, so the grid stays at one window per box instead of stacking duplicates.
+
 ## 1.3.4
 
 - **Submit works with the latest Claude Code:**  Claude Code 2.1.329 no longer asks "Ready to submit your answers?" on the last page of a question in parts.  NX9 now recognises that page anyway and shows Submit answers and Cancel.  Before, the window showed as asking with nothing to answer it with.
