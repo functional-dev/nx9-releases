@@ -2,6 +2,11 @@
 
 Every release of NX9, newest first.  Download any of them from the [releases page](https://github.com/functional-dev/nx9-releases/releases).
 
+## 1.3.7
+
+- **The reply box is gold while you type:**  in Type mode, the box you type a reply into has the same gold border as the window selected in the grid, so it is clear where your words will go.  In Voice mode it keeps its plain border, and a reply waiting to be sent stays green.
+- **A phone opens an answer at its TLDR:**  on a phone, a window's screen now opens at the TLDR that ends Claude's latest answer, instead of at the very bottom where its first lines are cut off.  When new work starts after it, the screen follows the bottom again, and if you scroll up to read, it stays where you put it.
+
 ## 1.3.6
 
 - **Rearrange the grid by dragging:**  on a Mac, press a window's box and drag it.  On a phone, hold the box for a moment, then drag.  The other boxes slide out of the way as it passes, and a box dropped on an empty space takes that space.  When you let go, each window takes the number of its new place:  its ⌥ shortcut in the dashboard, and the workspace its window sits on.  Tap Done, press Escape or tap outside the boxes to finish.
