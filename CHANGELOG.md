@@ -2,6 +2,11 @@
 
 Every release of NX9, newest first.  Download any of them from the [releases page](https://github.com/functional-dev/nx9-releases/releases).
 
+## 1.3.9
+
+- **Submit on long questions:**  when the answers to a question in parts are long, or carry notes, the review page runs taller than NX9 used to look.  It now shows Submit answers and Cancel however long the page is.  Before, the window showed as asking with nothing to answer it with.
+- **A larger splash on a Mac:**  when NX9 opens on a Mac, the NX9 name and the Functional Development mark are larger, at 15% of the window's width, and sit a little above the middle, as they do on a phone.
+
 ## 1.3.8
 
 - **A smaller reply box on a phone:**  in the Wall look, the bypass, edits and plan choices fold behind one button that names the current mode.  Tap it to change modes.  + file, the mode, hold and send now share one line, so the box takes less of the screen.
