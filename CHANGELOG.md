@@ -2,6 +2,13 @@
 
 Every release of NX9, newest first.  Download any of them from the [releases page](https://github.com/functional-dev/nx9-releases/releases).
 
+## 1.3.8
+
+- **A smaller reply box on a phone:**  in the Wall look, the bypass, edits and plan choices fold behind one button that names the current mode.  Tap it to change modes.  + file, the mode, hold and send now share one line, so the box takes less of the screen.
+- **Clearer where to type:**  in the Wall look, the gold border sits on the text field alone, not on the whole box around the buttons.
+- **The TLDR, found reliably:**  a phone now opens a finished answer at its TLDR even when Claude Code has printed a notice under it, such as "Compacted while idle", or there is an unsent draft in the input box.  Before, either of those sent the screen to the very bottom.
+- **A larger splash on a phone:**  on an iPhone held upright, the NX9 name and the Functional Development mark now fill three quarters of the screen width when NX9 opens.
+
 ## 1.3.7
 
 - **The reply box is gold while you type:**  in Type mode, the box you type a reply into has the same gold border as the window selected in the grid, so it is clear where your words will go.  In Voice mode it keeps its plain border, and a reply waiting to be sent stays green.
