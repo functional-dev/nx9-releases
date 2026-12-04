@@ -38,8 +38,7 @@ NX9 brings its own copy of Python and tmux.  On first launch it checks for kitty
 ## Install
 
 1. Download `NX9-<version>.dmg` from the [latest release](https://github.com/functional-dev/nx9-releases/releases/latest).
-2. Open it and drag **NX9** into **Applications**.
-3. Open NX9 from Applications.
+2. Open it and double-click **NX9** in its window.  NX9 puts itself in Applications and starts setup.
 
 NX9 is signed by Functional Development LLC and notarized by Apple, so it opens without warnings.  To check a download, compare its checksum with the `.sha256` file on the release page:
 
@@ -47,7 +46,7 @@ NX9 is signed by Functional Development LLC and notarized by Apple, so it opens 
 shasum -a 256 ~/Downloads/NX9-<version>.dmg
 ```
 
-To update, drag the new version into Applications and replace the old one.  Your settings are kept.
+To update, download the new version, open it and double-click **NX9** in its window, the same as installing.  NX9 updates itself and replaces the copy in Applications.  Your settings and sessions are kept.  Before 1.4.1, dragging NX9 into Applications while it ran could fail with error -36, so don't drag it in to update from 1.4.0 or earlier.
 
 To remove NX9, first take it off any other Macs you added, in **Preferences**, under **Other Macs**.  Then stop its background service, and delete the app and its settings:
 
