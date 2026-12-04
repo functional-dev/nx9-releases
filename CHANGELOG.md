@@ -2,6 +2,12 @@
 
 Every release of NX9, newest first.  Download any of them from the [releases page](https://github.com/functional-dev/nx9-releases/releases).
 
+## 1.4.1
+
+- **Updating works while NX9 runs:**  dragging a new NX9 into Applications over a running one could fail with Finder error -36, leave half an app in the Trash, and stop NX9.  NX9 now runs from its own copy in your home folder, so the app in Applications can be replaced at any time.
+- **Update from the disk image:**  on a Mac where NX9 is set up, double-click NX9 in the disk image's window.  It updates itself, then offers to replace the copy in Applications.  The window says so under "Drag NX9 to Applications".  A new Mac still drags NX9 into Applications.
+- **A newer copy, offered:**  when a newer NX9 is in Applications but not yet opened, the dashboard says so and offers Switch.
+
 ## 1.4.0
 
 - **A clearer disk image:**  opening the NX9 download now shows NX9 on the left, a red arrow, and Applications on the right, with "Drag NX9 to Applications" under the NX9 name at the top.  Installing reads left to right.  Before, Applications sat on the left and NX9 on the right, with nothing to say what to do.
