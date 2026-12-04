@@ -2,6 +2,10 @@
 
 Every release of NX9, newest first.  Download any of them from the [releases page](https://github.com/functional-dev/nx9-releases/releases).
 
+## 1.4.0
+
+- **A clearer disk image:**  opening the NX9 download now shows NX9 on the left, a red arrow, and Applications on the right, with "Drag NX9 to Applications" under the NX9 name at the top.  Installing reads left to right.  Before, Applications sat on the left and NX9 on the right, with nothing to say what to do.
+
 ## 1.3.9
 
 - **Submit on long questions:**  when the answers to a question in parts are long, or carry notes, the review page runs taller than NX9 used to look.  It now shows Submit answers and Cancel however long the page is.  Before, the window showed as asking with nothing to answer it with.
