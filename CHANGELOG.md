@@ -2,6 +2,16 @@
 
 Every release of NX9, newest first.  Download any of them from the [releases page](https://github.com/functional-dev/nx9-releases/releases).
 
+## 1.4.2
+
+- **Questions from the latest Claude Code:**  Claude Code 2.1.347 renamed the option that takes your own words to "Type something else".  NX9 read it as an ordinary choice, so tapping it could type the option's number as your answer.  It opens the box for your words again.  The question's title, a question in several parts and the review of your answers are read in their new layout too.
+- **One address that doesn't move:**  NX9 is always on port 8790.  Before, a restart that found 8790 busy for a moment could move NX9 to another port, and a Home Screen icon or bookmark then opened a blank page.  Now NX9 waits for 8790, and a Mac that had moved sends its old address on to the new one.
+- **Questions you can read on a phone:**  when a window asks you to choose, the card shows the question's title and its whole text, not just "it is asking you to choose", and each option shows what it means under its label.  On a phone, the search box, LAST ASKED and the screen fold into one row while the question is open, so the question gets the page;  tap the row to bring them back.
+- **Answers open at their TLDR on a Mac:**  as on a phone, a finished answer now opens at its TLDR instead of at the very bottom.
+- **Up and down through answers:**  three keys stacked to the left of LAST ASKED.  Up puts the TLDR of the answer before in the middle of the screen, down the answer after, and the third goes back to the latest answer.  While you're back, the ON SCREEN label says how far, such as "3 ANSWERS BACK".
+- **Paths in a TLDR open in one tap:**  when a file path in the quote that ends an answer is too long for its line, the two halves are now one link to the file.  Before, each half was a link of its own and neither opened anything.
+- **Voice after a Homebrew update:**  Homebrew renamed whisper-cpp to whisper.cpp and stopped including the speech model, which turned voice off.  NX9 now finds the new package, and when the model is missing it shows the one command that downloads it.
+
 ## 1.4.1
 
 - **Double-click to install or update:**  open the download and double-click NX9 in its window.  On a new Mac, NX9 puts itself in Applications and starts setup.  On a Mac where NX9 is set up, it updates itself and replaces the copy in Applications.  The window shows NX9 alone, with that one instruction.
